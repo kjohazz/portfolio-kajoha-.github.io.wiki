@@ -1,7 +1,3 @@
-### **Hello! My name is Karen Méndez.**
-
-I'm a web desing student and these are the moordboard, brief and wireframes from my project.
-
 
 # Moordboard
 

@@ -16,3 +16,7 @@ The target audience of my portfolio are the creative agencies and large companie
 
 # Specific needs
 
+* Demonstrate the knowledge gained.
+* Expose my individuality.
+* Reflect my creative process.
+* Make contact information visible.

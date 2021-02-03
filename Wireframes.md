@@ -7,5 +7,5 @@
 # Desing
 <div align="center"><a href="https://ibb.co/gwZDB67"><img src="https://i.ibb.co/hHFKtCM/design.jpg" alt="design" border="0"></a></div>
 
-#Web
+# Web
 <div align="center"><a href="https://ibb.co/4NhgsNw"><img src="https://i.ibb.co/12FJs2Y/web.jpg" alt="web" border="0"></a></div>

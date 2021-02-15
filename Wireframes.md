@@ -4,7 +4,7 @@
 # About Me
 <div align="center"><a href="https://ibb.co/YkVr2gP"><img src="https://i.ibb.co/hWTqs0L/about-me.jpg" alt="about-me" border="0" /></a></div>
 
-# Desing
+# Design
 <div align="center"><a href="https://ibb.co/MR2FqY5"><img src="https://i.ibb.co/LCkV4Lh/design.jpg" alt="design" border="0" /></a></div>
 
 # Web
